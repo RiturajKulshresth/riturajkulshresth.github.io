@@ -204,18 +204,14 @@ details: inline
 
   - Brand: Hot Wheels Premium
   - Scale: 1:64
-
-## On preorder
-
-- [ ] **McLaren F1 GTR 1995 Presentation**
+- [x] **McLaren F1 GTR 1995 Presentation**
 
   ![Mini GT McLaren F1 GTR 1995 Presentation](images/mini-gt-mclaren-f1-gtr-1318.jpg)
 
   - Brand: Mini GT
   - Scale: 1:64
-  - Due: End of December 2026
-  - Cost: 2,000
-  - Site: karzanddolls.in
+
+## On preorder
 
 - [ ] **Scania 770S A6x4NA Car Transporter** (V8 50th Anniversary, red)
 
@@ -308,7 +304,6 @@ details: inline
 
 | Model | Site | Cost (₹) |
 | ----- | ---- | -------: |
-| Mini GT McLaren F1 GTR 1995 Presentation (ETA end of December 2026) | karzanddolls.in | 2,000 |
 | Scania 770S A6x4NA Car Transporter, V8 50th Anniversary, red | karzanddolls.com | 10,000 |
 | CM Model Pagani Utopia, Giallo Ginevra (October 2026) | miniaturetoyshop.com | 3,000 |
 | Pop Race LBWK Truck, black (June 2027) | miniaturetoyshop.com | 9,000 |
@@ -318,4 +313,4 @@ details: inline
 | Porsche 918 halo64, blue | Indian Diorama | 6,500 |
 | Porsche 918, brown | Indian Diorama | 9,000 |
 | Ducati Panigale | NightShift Garage | 1,500 |
-| **Total, 10 preorders** | | **49,200** |
+| **Total, 9 preorders** | | **47,200** |

@@ -101,6 +101,24 @@ ranked: Buy order
   - Where: Timex India, Sai Creations, Ganga Ram's Watch Gallery
   - Note: The red motorsport version of TW2Y93300.
 
+- [x] **Seiko 5 Sports SKX Skeleton Style** (ref. SRPJ45K1, cal. 4R36)
+
+  ![Seiko 5 Sports SKX Skeleton Style SRPJ45K1](images/seiko-5-sports-skx-skeleton-srpj45k1.webp)
+
+  - Case: 42.5mm x 13.4mm stainless steel, 46mm lug-to-lug, unidirectional
+    bezel, screw-down see-through caseback, 165g
+  - Movement: 4R36 automatic with day-date, hacking and hand-winding, 24
+    jewels, 41h reserve
+  - Dial: Translucent blue showing the day and date discs, orange seconds
+    hand, LumiBrite hands, indexes and bezel pip
+  - Crystal: Hardlex
+  - Strap: Stainless steel bracelet, three-fold push-button clasp, 22mm
+  - Water: 100m
+  - Cost: 40,000 (Seiko India MRP), 36,000 at Tata CLiQ Luxury
+  - Where: Seiko India, Tata CLiQ Luxury, Helios
+  - Note: Some markets sell it as the "Time Sonar", after the 1970s Seiko its
+    dial is based on.
+
 ## Next up
 
 - [ ] **Seiko Prospex Alpinist Mechanical GMT** (ref. HBC007J1, cal. 6R54)
@@ -214,7 +232,6 @@ ranked: Buy order
 | Watch |
 | ----- |
 | Hamilton Khaki Field Mechanical 38mm (H69439931) |
-| Seiko 5 Sports (SRPD53K1) |
 | Tissot PRX 40mm (T137.407.11.041.00) |
 | Timex Tide, Temp and Compass (TW2Y14400UJ) |
 | Sugess Chrono Heritage 1963, 40mm (SU1963SW40/X) |
@@ -232,7 +249,8 @@ ranked: Buy order
 | Titan Light Leathers NT90134QL01 | Titan MRP | 13,415 |
 | Timex Marlin Chronograph TWEG26703 | Timex India MRP | 13,495 |
 | Timex Waterbury TW2Y93400UJ | Timex India MRP | 23,995 |
-| **Total, 6 watches** | | **67,792** |
+| Seiko 5 Sports SKX SRPJ45K1 | Seiko India MRP | 40,000 |
+| **Total, 7 watches** | | **1,07,792** |
 
 ### Next up
 
@@ -252,4 +270,4 @@ ranked: Buy order
 | Seiko Speedtimer Solar HBJ001P1 | Seiko India MRP | 85,000 |
 | **Total, 3 watches** | | **98,995** |
 
-On the wrist and next up together: **₹2,25,517**. With someday: **₹3,24,512**.
+On the wrist and next up together: **₹2,65,517**. With someday: **₹3,64,512**.
