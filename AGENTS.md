@@ -52,7 +52,8 @@ Fields, in this order, skipping any that don't apply:
 - **Watches:** On the wrist (`[x]`), Next up (`[ ]`), Someday (no box), Passed
   on, What it all costs. Next up is in buy order, its numbers labelled by
   `ranked: Buy order`, so insert a watch at its place in that order and ask if
-  it's unclear.
+  it's unclear. An empty section is deleted along with its cost table, and
+  recreated with its table when a watch next goes in it.
   When a watch arrives, move it to On the wrist and tick it. A dropped watch
   becomes a `Name (reference)` row in the Passed on table, and its card and
   photo are deleted.

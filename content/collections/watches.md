@@ -119,9 +119,7 @@ ranked: Buy order
   - Note: Some markets sell it as the "Time Sonar", after the 1970s Seiko its
     dial is based on.
 
-## Next up
-
-- [ ] **Seiko Prospex Alpinist Mechanical GMT** (ref. HBC007J1, cal. 6R54)
+- [x] **Seiko Prospex Alpinist Mechanical GMT** (ref. HBC007J1, cal. 6R54)
 
   ![Seiko Prospex Alpinist Mechanical GMT HBC007J1](images/seiko-alpinist-gmt-hbc007j1.webp)
 
@@ -132,10 +130,10 @@ ranked: Buy order
   - Crystal: Curved sapphire
   - Strap: Cow leather
   - Water: 200m
-  - Cost: 1,10,000 available, against the 1,20,000 Seiko India MRP
-  - Where: Seiko India, Just In Time, Ethos
+  - Cost: 96,000 at Helios, against the 1,20,000 Seiko India MRP
+  - Where: Helios
 
-- [ ] **Orient Classic & Simple Style Semi Skeleton** (ref. RA-AG0002S)
+- [x] **Orient Classic & Simple Style Semi Skeleton** (ref. RA-AG0002S)
 
   ![Orient Classic & Simple Style Semi Skeleton RA-AG0002S](images/orient-semi-skeleton-ra-ag0002s.webp)
 
@@ -146,32 +144,22 @@ ranked: Buy order
   - Crystal: Domed mineral
   - Strap: Brown croc-pattern leather, 21mm
   - Water: 30m
-  - Cost: 31,725 (Citywatches India, down from 33,885). Orient India lists it
-    at 31,990.
-  - Where: Citywatches, in stock, ships from India or Singapore. Orient India
-    is sold out, and names only orientwatch.in and Arbana as authorised
-    sellers. Indian listings use RA-AG0002S10B.
+  - Cost: 33,000 at Helios
+  - Where: Helios
+  - Note: Indian listings use RA-AG0002S10B.
 
-- [ ] **Vostok Amphibia Scuba Dude** (ref. 420059)
+- [x] **Casio Enticer Ice Blue** (ref. MTP-SN2KD-2A, A2451)
 
-  ![Vostok Amphibia Scuba Dude 420059](images/vostok-amphibia-420059.jpg)
+  ![Casio Enticer Ice Blue MTP-SN2KD-2A](images/casio-mtp-sn2kd-2a-a2451.avif)
 
-  - Case: 39.6mm x 15mm steel 420 case, 46mm lug-to-lug, screw-down crown,
-    bidirectional bezel
-  - Movement: Cal. 2416B automatic with date and hand-winding, 31 jewels, 31h
-    reserve, rated -20 to +60 seconds a day
-  - Dial: Matte blue Scuba Dude, lumed hands and markers
-  - Crystal: Domed acrylic
-  - Strap: 18mm. Steel bracelet from Meranom; Amazon sellers fit nylon,
-    leather or mesh instead.
-  - Water: 200m
-  - Cost: 16,000 (Amazon.in, October 2026). Has been as low as 15,467 and as
-    high as 34,922.
-  - Where: Amazon.in, Dropy (22,669 on orange nylon). Meranom direct is 153
-    USD, about 19,400 landed before shipping, and takes one to two months by
-    Russian post.
-  - Note: Listings call it 40mm or 41mm; Meranom measures 39mm across. The
-    dial reads blue or teal depending on the production batch.
+  - Case: 43mm x 8mm brass with ion plating, 49mm lug-to-lug, 100g
+  - Movement: Quartz module 2364 with day and date, SR621SW battery, made in
+    India
+  - Dial: Ice blue with three subdials for day, date and 24-hour time
+  - Crystal: Mineral
+  - Strap: Stainless steel bracelet, three-fold clasp
+  - Water: 30m
+  - Where: Gift
 
 ## Someday
 
@@ -227,6 +215,27 @@ ranked: Buy order
     the existing SSC solar Speedtimers, which Seiko India lists at 75,000
     (SSC941P1, SSC943P1, SSC911P1). The difference is the bezel markings.
 
+- **Vostok Amphibia Scuba Dude** (ref. 420059)
+
+  ![Vostok Amphibia Scuba Dude 420059](images/vostok-amphibia-420059.jpg)
+
+  - Case: 39.6mm x 15mm steel 420 case, 46mm lug-to-lug, screw-down crown,
+    bidirectional bezel
+  - Movement: Cal. 2416B automatic with date and hand-winding, 31 jewels, 31h
+    reserve, rated -20 to +60 seconds a day
+  - Dial: Matte blue Scuba Dude, lumed hands and markers
+  - Crystal: Domed acrylic
+  - Strap: 18mm. Steel bracelet from Meranom; Amazon sellers fit nylon,
+    leather or mesh instead.
+  - Water: 200m
+  - Cost: 16,000 (Amazon.in, October 2026). Has been as low as 15,467 and as
+    high as 34,922.
+  - Where: Amazon.in, Dropy (22,669 on orange nylon). Meranom direct is 153
+    USD, about 19,400 landed before shipping, and takes one to two months by
+    Russian post.
+  - Note: Listings call it 40mm or 41mm; Meranom measures 39mm across. The
+    dial reads blue or teal depending on the production batch.
+
 ## Passed on
 
 | Watch |
@@ -250,16 +259,9 @@ ranked: Buy order
 | Timex Marlin Chronograph TWEG26703 | Timex India MRP | 13,495 |
 | Timex Waterbury TW2Y93400UJ | Timex India MRP | 23,995 |
 | Seiko 5 Sports SKX SRPJ45K1 | Seiko India MRP | 40,000 |
-| **Total, 7 watches** | | **1,07,792** |
-
-### Next up
-
-| Watch | Source | Cost (₹) |
-| ----- | ------ | -------: |
-| Seiko Alpinist GMT HBC007J1 | Street price, MRP 1,20,000 | 1,10,000 |
-| Orient Semi Skeleton RA-AG0002S | Citywatches India | 31,725 |
-| Vostok Amphibia 420059 | Amazon.in | 16,000 |
-| **Total, 3 watches** | | **1,57,725** |
+| Seiko Alpinist GMT HBC007J1 | Helios, MRP 1,20,000 | 96,000 |
+| Orient Semi Skeleton RA-AG0002S | Helios | 33,000 |
+| **Total, 9 watches** | | **2,36,792** |
 
 ### Someday
 
@@ -268,6 +270,7 @@ ranked: Buy order
 | Casio AE-1200WHL-5AVDF | Casio India Shop MRP | 3,995 |
 | Casio Pro Trek PRW-35-7 | Street price, MRP 15,995 | 10,000 |
 | Seiko Speedtimer Solar HBJ001P1 | Seiko India MRP | 85,000 |
-| **Total, 3 watches** | | **98,995** |
+| Vostok Amphibia 420059 | Amazon.in | 16,000 |
+| **Total, 4 watches** | | **1,14,995** |
 
-On the wrist and next up together: **₹2,65,517**. With someday: **₹3,64,512**.
+On the wrist and someday together: **₹3,51,787**.
