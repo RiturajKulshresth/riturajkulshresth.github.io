@@ -22,7 +22,7 @@ ranked: Buy order
   - Strap: Stainless steel bracelet, adjustable clasp
   - Water: Splash resistant, no depth rating
   - Cost: 1,695 (Casio India Shop MRP), 1,441 at Opto Watch
-  - Where: Casio India Shop, Amazon.in, Opto Watch
+  - Where: Amazon.in
 
 - [x] **Timex Weekender 40mm** (ref. T2P495UJ)
 
@@ -37,7 +37,7 @@ ranked: Buy order
   - Water: 30m
   - Cost: 4,197 (Timex India, 40 percent off the 6,995 MRP), 4,195 at Only
     Watches
-  - Where: Timex India, Just Watches, Only Watches
+  - Where: Tata CLiQ Luxury
 
 - [x] **Casio Edifice Standard Chronograph** (ref. EFV-540DC-1AV, EX414)
 
@@ -53,7 +53,7 @@ ranked: Buy order
     clasp
   - Water: 100m
   - Cost: 10,995 (Casio India MRP), 7,696 at Tata CLiQ Luxury
-  - Where: Tata CLiQ Luxury, Citywatches, Swiss Time House
+  - Where: Gift
 
 - [x] **Titan Light Leathers Multifunction** (ref. NT90134QL01)
 
@@ -67,7 +67,7 @@ ranked: Buy order
   - Strap: Brown leather, tang buckle
   - Water: 50m
   - Cost: 13,415 (Titan MRP), 10,061 at Lifestyle
-  - Where: Titan, Myntra, Lifestyle
+  - Where: Gift, from Kamal Watch Company
 
 - [x] **Timex Marlin Chronograph 42mm** (ref. TWEG26703)
 
@@ -81,8 +81,7 @@ ranked: Buy order
   - Water: 50m
   - Cost: 13,495 (Timex India MRP), 11,471 at Watch Brand and Chawla and
     Chhabra
-  - Where: Timex India, Just In Time, Swiss Time House, Watch Brand, Chawla
-    and Chhabra
+  - Where: Amazon.in
   - Note: This is the quartz Marlin, not the hand-wound mechanical one that
     shares the name. The steel bracelet version is TWEG26704.
 
@@ -98,7 +97,7 @@ ranked: Buy order
   - Strap: Red perforated leather, 20mm, quick-release
   - Water: 50m
   - Cost: 23,995 (Timex India MRP)
-  - Where: Timex India, Sai Creations, Ganga Ram's Watch Gallery
+  - Where: Just In Time
   - Note: The red motorsport version of TW2Y93300.
 
 - [x] **Seiko 5 Sports SKX Skeleton Style** (ref. SRPJ45K1, cal. 4R36)
@@ -115,7 +114,7 @@ ranked: Buy order
   - Strap: Stainless steel bracelet, three-fold push-button clasp, 22mm
   - Water: 100m
   - Cost: 40,000 (Seiko India MRP), 36,000 at Tata CLiQ Luxury
-  - Where: Seiko India, Tata CLiQ Luxury, Helios
+  - Where: Gift
   - Note: Some markets sell it as the "Time Sonar", after the 1970s Seiko its
     dial is based on.
 
@@ -159,6 +158,7 @@ ranked: Buy order
   - Crystal: Mineral
   - Strap: Stainless steel bracelet, three-fold clasp
   - Water: 30m
+  - Cost: 4,995 (Casio India MRP)
   - Where: Gift
 
 ## Someday
@@ -261,7 +261,8 @@ ranked: Buy order
 | Seiko 5 Sports SKX SRPJ45K1 | Seiko India MRP | 40,000 |
 | Seiko Alpinist GMT HBC007J1 | Helios, MRP 1,20,000 | 96,000 |
 | Orient Semi Skeleton RA-AG0002S | Helios | 33,000 |
-| **Total, 9 watches** | | **2,36,792** |
+| Casio Enticer MTP-SN2KD-2A | Casio India MRP | 4,995 |
+| **Total, 10 watches** | | **2,41,787** |
 
 ### Someday
 
@@ -273,4 +274,4 @@ ranked: Buy order
 | Vostok Amphibia 420059 | Amazon.in | 16,000 |
 | **Total, 4 watches** | | **1,14,995** |
 
-On the wrist and someday together: **₹3,51,787**.
+On the wrist and someday together: **₹3,56,782**.
