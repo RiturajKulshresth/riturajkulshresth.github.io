@@ -163,41 +163,6 @@ ranked: Buy order
 
 ## Someday
 
-- **Casio AE-1200WHL-5AVDF** (D383)
-
-  ![Casio AE-1200WHL-5AVDF](images/casio-ae-1200whl-5avdf.avif)
-
-  - Case: 45 x 42.1 x 12.5mm resin, 39g, gold-tone bezel
-  - Movement: Digital quartz, ten-year CR2025 battery
-  - Features: World time across 31 zones and 48 cities, stopwatch, countdown
-    timer, auto-calendar to 2099, LED backlight
-  - Crystal: Resin
-  - Strap: Burgundy leather
-  - Water: 100m
-  - Cost: 3,995 (Casio India Shop MRP), 3,795 on Flipkart. Swiss Time House
-    and other resellers ask 4,495.
-  - Where: Casio India Shop, Flipkart, Swiss Time House, Amazon
-  - Note: The Casio Royale on leather instead of the steel bracelet.
-
-- **Casio Pro Trek PRW-35-7**
-
-  ![Casio Pro Trek PRW-35-7](images/casio-protrek-prw-35-7.avif)
-
-  - Case: 51.2 x 44.6 x 13mm white bio-based resin, 45g
-  - Movement: Tough Solar, Multiband 6 radio sync, about 7 months on a full
-    charge, 22 with power saving
-  - Features: Triple Sensor (altimeter and barometer, compass, thermometer),
-    world time across 31 zones, sunrise and sunset times, LED backlight
-  - Dial: Digital LCD
-  - Crystal: Mineral
-  - Strap: White bio-based resin with slits, buckle
-  - Water: 100m
-  - Cost: 10,000 available, against the 15,995 India MRP (PRW-35-7DR)
-  - Where: Casio India, regularly out of stock. Swiss Time House and
-    Citywatches also list it. Japan sells the -7JF at about 24,000 before
-    duty.
-  - Note: Casio's international site marks it as an old model.
-
 - **Seiko Prospex Speedtimer Solar Chronograph** (ref. HBJ001P1)
 
   ![Seiko Prospex Speedtimer Solar Chronograph HBJ001P1](images/seiko-speedtimer-solar-hbj001p1.webp)
@@ -241,6 +206,8 @@ ranked: Buy order
 | Watch |
 | ----- |
 | Hamilton Khaki Field Mechanical 38mm (H69439931) |
+| Casio AE-1200WHL-5AVDF (D383) |
+| Casio Pro Trek PRW-35-7 |
 | Tissot PRX 40mm (T137.407.11.041.00) |
 | Timex Tide, Temp and Compass (TW2Y14400UJ) |
 | Sugess Chrono Heritage 1963, 40mm (SU1963SW40/X) |
@@ -268,10 +235,8 @@ ranked: Buy order
 
 | Watch | Source | Cost (₹) |
 | ----- | ------ | -------: |
-| Casio AE-1200WHL-5AVDF | Casio India Shop MRP | 3,995 |
-| Casio Pro Trek PRW-35-7 | Street price, MRP 15,995 | 10,000 |
 | Seiko Speedtimer Solar HBJ001P1 | Seiko India MRP | 85,000 |
 | Vostok Amphibia 420059 | Amazon.in | 16,000 |
-| **Total, 4 watches** | | **1,14,995** |
+| **Total, 2 watches** | | **1,01,000** |
 
-On the wrist and someday together: **₹3,56,782**.
+On the wrist and someday together: **₹3,42,787**.
