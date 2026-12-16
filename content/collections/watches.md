@@ -12,20 +12,6 @@ Collection complete. Another one only if something really catches my eye. ;)
 
 ## On the wrist
 
-- [x] **Casio Vintage** (ref. A158WA-1, D011)
-
-  ![Casio Vintage A158WA-1](images/casio-vintage-a158wa-1.avif)
-
-  - Case: 36.8mm x 33.2mm x 8.2mm chrome-plated resin, 46g
-  - Movement: Quartz digital, 1/100-second stopwatch, daily alarm, hourly
-    time signal, auto-calendar, LED light, CR2016 battery, made in China
-  - Dial: Digital LCD
-  - Crystal: Resin
-  - Strap: Stainless steel bracelet, adjustable clasp
-  - Water: Splash resistant, no depth rating
-  - Cost: 1,695 (Casio India Shop MRP), 1,441 at Opto Watch
-  - Where: Amazon.in
-
 - [x] **Timex Weekender 40mm** (ref. T2P495UJ)
 
   ![Timex Weekender 40mm cream](images/timex-weekender-t2p495uj.webp)
@@ -149,20 +135,6 @@ Collection complete. Another one only if something really catches my eye. ;)
   - Where: Helios
   - Note: Indian listings use RA-AG0002S10B.
 
-- [x] **Casio Enticer Ice Blue** (ref. MTP-SN2KD-2A, A2451)
-
-  ![Casio Enticer Ice Blue MTP-SN2KD-2A](images/casio-mtp-sn2kd-2a-a2451.avif)
-
-  - Case: 43mm x 8mm brass with ion plating, 49mm lug-to-lug, 100g
-  - Movement: Quartz module 2364 with day and date, SR621SW battery, made in
-    India
-  - Dial: Ice blue with three subdials for day, date and 24-hour time
-  - Crystal: Mineral
-  - Strap: Stainless steel bracelet, three-fold clasp
-  - Water: 30m
-  - Cost: 4,995 (Casio India MRP)
-  - Where: Gift
-
 ## Passed on
 
 | Watch |
@@ -183,7 +155,6 @@ Collection complete. Another one only if something really catches my eye. ;)
 
 | Watch | Source | Cost (₹) |
 | ----- | ------ | -------: |
-| Casio Vintage A158WA-1 | Casio India Shop MRP | 1,695 |
 | Timex Weekender T2P495UJ | Timex India | 4,197 |
 | Casio Edifice EFV-540DC-1AV | Casio India MRP | 10,995 |
 | Titan Light Leathers NT90134QL01 | Titan MRP | 13,415 |
@@ -192,5 +163,4 @@ Collection complete. Another one only if something really catches my eye. ;)
 | Seiko 5 Sports SKX SRPJ45K1 | Seiko India MRP | 40,000 |
 | Seiko Alpinist GMT HBC007J1 | Helios, MRP 1,20,000 | 96,000 |
 | Orient Semi Skeleton RA-AG0002S | Helios | 33,000 |
-| Casio Enticer MTP-SN2KD-2A | Casio India MRP | 4,995 |
-| **Total, 10 watches** | | **2,41,787** |
+| **Total, 8 watches** | | **2,35,097** |
