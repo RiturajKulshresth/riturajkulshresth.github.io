@@ -93,3 +93,6 @@ method (how prices were checked, when items move), no advice or opinion ("so
 it's a desk watch"), no explaining terms, and no rankings that go stale. A
 `Note:` holds only facts worth not looking up again, such as a reference
 mismatch or a sibling variant. No em dashes or en dashes.
+
+The one line under the `# Watches` title (the collection is complete) is the
+owner’s own words, so keep it.

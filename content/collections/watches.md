@@ -8,6 +8,8 @@ ranked: Buy order
 
 # Watches
 
+Collection complete. Another one only if something really catches my eye. ;)
+
 ## On the wrist
 
 - [x] **Casio Vintage** (ref. A158WA-1, D011)
@@ -161,46 +163,6 @@ ranked: Buy order
   - Cost: 4,995 (Casio India MRP)
   - Where: Gift
 
-## Someday
-
-- **Seiko Prospex Speedtimer Solar Chronograph** (ref. HBJ001P1)
-
-  ![Seiko Prospex Speedtimer Solar Chronograph HBJ001P1](images/seiko-speedtimer-solar-hbj001p1.webp)
-
-  - Case: 41.4mm x 13mm
-  - Movement: V192 solar quartz chronograph, plus or minus 15 seconds a
-    month, roughly 6 months on a full charge
-  - Dial: Grey with black subdials
-  - Crystal: Curved sapphire
-  - Strap: Steel bracelet
-  - Water: 100m
-  - Cost: 85,000 (Seiko India MRP)
-  - Where: Seiko India online store, Seiko Boutique, Ethos
-  - Note: Announced September 2026 alongside HBJ002 to HBJ004. Near copies of
-    the existing SSC solar Speedtimers, which Seiko India lists at 75,000
-    (SSC941P1, SSC943P1, SSC911P1). The difference is the bezel markings.
-
-- **Vostok Amphibia Scuba Dude** (ref. 420059)
-
-  ![Vostok Amphibia Scuba Dude 420059](images/vostok-amphibia-420059.jpg)
-
-  - Case: 39.6mm x 15mm steel 420 case, 46mm lug-to-lug, screw-down crown,
-    bidirectional bezel
-  - Movement: Cal. 2416B automatic with date and hand-winding, 31 jewels, 31h
-    reserve, rated -20 to +60 seconds a day
-  - Dial: Matte blue Scuba Dude, lumed hands and markers
-  - Crystal: Domed acrylic
-  - Strap: 18mm. Steel bracelet from Meranom; Amazon sellers fit nylon,
-    leather or mesh instead.
-  - Water: 200m
-  - Cost: 16,000 (Amazon.in, October 2026). Has been as low as 15,467 and as
-    high as 34,922.
-  - Where: Amazon.in, Dropy (22,669 on orange nylon). Meranom direct is 153
-    USD, about 19,400 landed before shipping, and takes one to two months by
-    Russian post.
-  - Note: Listings call it 40mm or 41mm; Meranom measures 39mm across. The
-    dial reads blue or teal depending on the production batch.
-
 ## Passed on
 
 | Watch |
@@ -208,6 +170,8 @@ ranked: Buy order
 | Hamilton Khaki Field Mechanical 38mm (H69439931) |
 | Casio AE-1200WHL-5AVDF (D383) |
 | Casio Pro Trek PRW-35-7 |
+| Vostok Amphibia Scuba Dude (420059) |
+| Seiko Prospex Speedtimer Solar Chronograph (HBJ001P1) |
 | Tissot PRX 40mm (T137.407.11.041.00) |
 | Timex Tide, Temp and Compass (TW2Y14400UJ) |
 | Sugess Chrono Heritage 1963, 40mm (SU1963SW40/X) |
@@ -230,13 +194,3 @@ ranked: Buy order
 | Orient Semi Skeleton RA-AG0002S | Helios | 33,000 |
 | Casio Enticer MTP-SN2KD-2A | Casio India MRP | 4,995 |
 | **Total, 10 watches** | | **2,41,787** |
-
-### Someday
-
-| Watch | Source | Cost (₹) |
-| ----- | ------ | -------: |
-| Seiko Speedtimer Solar HBJ001P1 | Seiko India MRP | 85,000 |
-| Vostok Amphibia 420059 | Amazon.in | 16,000 |
-| **Total, 2 watches** | | **1,01,000** |
-
-On the wrist and someday together: **₹3,42,787**.
