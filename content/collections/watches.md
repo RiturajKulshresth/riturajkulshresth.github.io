@@ -23,8 +23,7 @@ Collection complete. Another one only if something really catches my eye. ;)
   - Crystal: Mineral
   - Strap: Brown leather slip-through, 20mm
   - Water: 30m
-  - Cost: 4,197 (Timex India, 40 percent off the 6,995 MRP), 4,195 at Only
-    Watches
+  - Cost: 4,197 (Timex India, MRP 6,995), 4,195 at Only Watches
   - Where: Tata CLiQ Luxury
 
 - [x] **Casio Edifice Standard Chronograph** (ref. EFV-540DC-1AV, EX414)
@@ -57,21 +56,21 @@ Collection complete. Another one only if something really catches my eye. ;)
   - Cost: 13,415 (Titan MRP), 10,061 at Lifestyle
   - Where: Gift, from Kamal Watch Company
 
-- [x] **Timex Marlin Chronograph 42mm** (ref. TWEG26703)
+- [x] **Timex Marlin Chronograph Tachymeter 40mm** (ref. TW2W10300UJ)
 
-  ![Timex Marlin Chronograph TWEG26703](images/timex-marlin-tweg26703.webp)
+  ![Timex Marlin Chronograph Tachymeter TW2W10300UJ](images/timex-marlin-tw2w10300uj.webp)
 
-  - Case: 42mm x 13mm stainless steel, 55g
-  - Movement: VK63 quartz chronograph with date, SR936SW battery
-  - Dial: Silver-tone panda with three black subdials and a tachymeter scale
+  - Case: 40mm x 13mm stainless steel
+  - Movement: Quartz chronograph with date, SR936SW battery
+  - Dial: Silver with three black subdials, tachymeter scale
   - Crystal: Acrylic
-  - Strap: Black leather, 22mm
+  - Strap: Black leather, 20mm
   - Water: 50m
-  - Cost: 13,495 (Timex India MRP), 11,471 at Watch Brand and Chawla and
-    Chhabra
+  - Cost: 13,495 (Timex India MRP)
   - Where: Amazon.in
   - Note: This is the quartz Marlin, not the hand-wound mechanical one that
-    shares the name. The steel bracelet version is TWEG26704.
+    shares the name. The steel bracelet version is TW2W10400UJ, and the 42mm
+    one is TWEG26703.
 
 - [x] **Timex Waterbury Heritage Chronograph 39mm** (ref. TW2Y93400UJ)
 
@@ -110,28 +109,30 @@ Collection complete. Another one only if something really catches my eye. ;)
 
   ![Seiko Prospex Alpinist Mechanical GMT HBC007J1](images/seiko-alpinist-gmt-hbc007j1.webp)
 
-  - Case: 39.5mm x 13.6mm, 46.4mm lug-to-lug, see-through caseback
+  - Case: 39.5mm x 13.6mm stainless steel, 46.4mm lug-to-lug, see-through
+    caseback
   - Movement: 6R54 true GMT, 72h reserve
   - Features: Internal rotating compass ring
   - Dial: Green sunray
   - Crystal: Curved sapphire
   - Strap: Cow leather
   - Water: 200m
-  - Cost: 96,000 at Helios, against the 1,20,000 Seiko India MRP
+  - Cost: 1,20,000 (Seiko India MRP)
   - Where: Helios
 
 - [x] **Orient Classic & Simple Style Semi Skeleton** (ref. RA-AG0002S)
 
   ![Orient Classic & Simple Style Semi Skeleton RA-AG0002S](images/orient-semi-skeleton-ra-ag0002s.webp)
 
-  - Case: 40.5mm x 12mm steel, 46mm lug-to-lug, see-through caseback
+  - Case: 40.5mm x 12mm stainless steel, 46mm lug-to-lug, see-through
+    caseback
   - Movement: In-house F6T22 automatic, hacking and hand-winding, 40h
     reserve, rated -15 to +25 seconds a day, no date
   - Dial: White, open heart at 9 o'clock
   - Crystal: Domed mineral
   - Strap: Brown croc-pattern leather, 21mm
   - Water: 30m
-  - Cost: 33,000 at Helios
+  - Cost: 40,000 (Helios)
   - Where: Helios
   - Note: Indian listings use RA-AG0002S10B.
 
@@ -139,15 +140,9 @@ Collection complete. Another one only if something really catches my eye. ;)
 
 | Watch |
 | ----- |
-| Hamilton Khaki Field Mechanical 38mm (H69439931) |
-| Casio AE-1200WHL-5AVDF (D383) |
-| Casio Pro Trek PRW-35-7 |
-| Vostok Amphibia Scuba Dude (420059) |
 | Seiko Prospex Speedtimer Solar Chronograph (HBJ001P1) |
-| Tissot PRX 40mm (T137.407.11.041.00) |
 | Timex Tide, Temp and Compass (TW2Y14400UJ) |
 | Sugess Chrono Heritage 1963, 40mm (SU1963SW40/X) |
-| CIGA Design Blue Planet, Series U |
 
 ## What it all costs
 
@@ -158,9 +153,9 @@ Collection complete. Another one only if something really catches my eye. ;)
 | Timex Weekender T2P495UJ | Timex India | 4,197 |
 | Casio Edifice EFV-540DC-1AV | Casio India MRP | 10,995 |
 | Titan Light Leathers NT90134QL01 | Titan MRP | 13,415 |
-| Timex Marlin Chronograph TWEG26703 | Timex India MRP | 13,495 |
+| Timex Marlin Chronograph TW2W10300UJ | Timex India MRP | 13,495 |
 | Timex Waterbury TW2Y93400UJ | Timex India MRP | 23,995 |
 | Seiko 5 Sports SKX SRPJ45K1 | Seiko India MRP | 40,000 |
-| Seiko Alpinist GMT HBC007J1 | Helios, MRP 1,20,000 | 96,000 |
-| Orient Semi Skeleton RA-AG0002S | Helios | 33,000 |
-| **Total, 8 watches** | | **2,35,097** |
+| Seiko Alpinist GMT HBC007J1 | Seiko India MRP | 1,20,000 |
+| Orient Semi Skeleton RA-AG0002S | Helios | 40,000 |
+| **Total, 8 watches** | | **2,66,097** |
