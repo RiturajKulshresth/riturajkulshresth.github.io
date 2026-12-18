@@ -140,6 +140,8 @@ Collection complete. Another one only if something really catches my eye. ;)
 
 - **Seiko Prospex Speedtimer Solar Chronograph** (ref. SSC961P1, cal. V192)
 
+  ![Seiko Prospex Speedtimer Solar Chronograph SSC961P1](images/seiko-speedtimer-solar-ssc961p1.webp)
+
   - Case: 39mm x 13.3mm stainless steel, 45.5mm lug-to-lug, screw-down
     caseback, 165g
   - Movement: V192 solar chronograph with date, 24-hour hand and power reserve
@@ -155,11 +157,14 @@ Collection complete. Another one only if something really catches my eye. ;)
 
 - **Sugess Chrono Heritage 1963 38mm** (cal. Seagull ST1901)
 
+  ![Sugess Chrono Heritage 1963 38mm](images/sugess-chrono-heritage-1963-38mm.avif)
+
   - Case: 38mm x 13mm 316L stainless steel, exhibition caseback
   - Movement: ST1901 manual-wind column-wheel chronograph, 21 jewels, 21,600
     bph, 45h reserve
+  - Dial: Cream
   - Crystal: Sapphire
-  - Strap: Nylon NATO, 18mm
+  - Strap: Green nylon NATO, 18mm
   - Water: 30m
   - Cost: 24,075 (189.99 USD landed)
   - Where: sugessofficial.com
