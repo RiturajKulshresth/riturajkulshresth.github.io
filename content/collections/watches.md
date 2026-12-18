@@ -136,13 +136,33 @@ Collection complete. Another one only if something really catches my eye. ;)
   - Where: Helios
   - Note: Indian listings use RA-AG0002S10B.
 
-## Passed on
+## Someday
 
-| Watch |
-| ----- |
-| Seiko Prospex Speedtimer Solar Chronograph (HBJ001P1) |
-| Timex Tide, Temp and Compass (TW2Y14400UJ) |
-| Sugess Chrono Heritage 1963, 40mm (SU1963SW40/X) |
+- **Seiko Prospex Speedtimer Solar Chronograph** (ref. SSC961P1, cal. V192)
+
+  - Case: 39mm x 13.3mm stainless steel, 45.5mm lug-to-lug, screw-down
+    caseback, 165g
+  - Movement: V192 solar chronograph with date, 24-hour hand and power reserve
+    indicator, plus or minus 15 seconds a month, roughly 6 months on a full
+    charge
+  - Dial: White panda with black subdials, LumiBrite plongeur hands
+  - Crystal: Curved sapphire, anti-reflective coating on the inside
+  - Strap: Stainless steel bracelet, three-fold push-button clasp, 20mm
+  - Water: 100m
+  - Cost: 80,000 (Seiko India MRP)
+  - Where: Seiko India online store, Ethos, Kamal Watch Company
+  - Note: Modelled on the SSC813.
+
+- **Sugess Chrono Heritage 1963 38mm** (cal. Seagull ST1901)
+
+  - Case: 38mm x 13mm 316L stainless steel, exhibition caseback
+  - Movement: ST1901 manual-wind column-wheel chronograph, 21 jewels, 21,600
+    bph, 45h reserve
+  - Crystal: Sapphire
+  - Strap: Nylon NATO, 18mm
+  - Water: 30m
+  - Cost: 24,075 (189.99 USD landed)
+  - Where: sugessofficial.com
 
 ## What it all costs
 
@@ -159,3 +179,13 @@ Collection complete. Another one only if something really catches my eye. ;)
 | Seiko Alpinist GMT HBC007J1 | Seiko India MRP | 1,20,000 |
 | Orient Semi Skeleton RA-AG0002S | Helios | 40,000 |
 | **Total, 8 watches** | | **2,66,097** |
+
+### Someday
+
+| Watch | Source | Cost (₹) |
+| ----- | ------ | -------: |
+| Seiko Speedtimer Solar SSC961P1 | Seiko India MRP | 80,000 |
+| Sugess Chrono Heritage 1963 38mm | sugessofficial.com, landed | 24,075 |
+| **Total, 2 watches** | | **1,04,075** |
+
+On the wrist and someday together: **₹3,70,172**.
